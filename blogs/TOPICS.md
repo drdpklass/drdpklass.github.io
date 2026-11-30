@@ -15,3 +15,4 @@
 | 2026-11-27 | ai | Human-in-the-Loop Evidence Pack for GenAI-Assisted Finance Decisions in Indian Companies | 2026-11-27-Human-in-the-Loop-Evidence-Pack-for-GenAI-Assisted-Finance-Decisions-in-Indian-Companies.html |
 | 2026-11-28 | policy | MSME Credit Friction under the Unified Lending Interface: Evidence Bankers and Scholars Need Before the Next Cycle | 2026-11-28-MSME-Credit-Friction-Under-the-Unified-Lending-Interface.html |
 | 2026-11-29 | career | Reference Letters That Survive an Indian Faculty Shortlist | 2026-11-29-Reference-Letters-That-Survive-an-Indian-Faculty-Shortlist.html |
+| 2026-11-30 | research | Sample Construction Protocol for CMIE Prowess and Exchange Data in Indian Finance Research | 2026-11-30-Sample-Construction-Protocol-for-CMIE-Prowess-and-Exchange-Data-in-Indian-Finance-Research.html |
