@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sample Construction Protocol for CMIE Prowess and Exchange Data in Indian Finance Research | DrDPKlass</title>
+<meta name="description" content="Practical protocol for Indian finance scholars to build a defensible archival sample from CMIE Prowess and exchange files that survives reviewer scrutiny on attrition and bias.">
+<link rel="canonical" href="https://drdpklass.com/blogs/2026-11-30-Sample-Construction-Protocol-for-CMIE-Prowess-and-Exchange-Data-in-Indian-Finance-Research.html">
+<meta property="og:title" content="Sample Construction Protocol for CMIE Prowess and Exchange Data in Indian Finance Research | DrDPKlass">
+<meta property="og:description" content="Practical protocol for Indian finance scholars to build a defensible archival sample from CMIE Prowess and exchange files that survives reviewer scrutiny on attrition and bias.">
+<meta property="og:url" content="https://drdpklass.com/blogs/2026-11-30-Sample-Construction-Protocol-for-CMIE-Prowess-and-Exchange-Data-in-Indian-Finance-Research.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DrDPKlass">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Sample Construction Protocol for CMIE Prowess and Exchange Data in Indian Finance Research",
+  "description": "Practical protocol for Indian finance scholars to build a defensible archival sample from CMIE Prowess and exchange files that survives reviewer scrutiny on attrition and bias.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Debasis Pahi",
+    "affiliation": "IIT Kharagpur"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DrDPKlass",
+    "url": "https://drdpklass.com"
+  },
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://drdpklass.com/blogs/2026-11-30-Sample-Construction-Protocol-for-CMIE-Prowess-and-Exchange-Data-in-Indian-Finance-Research.html"
+  },
+  "url": "https://drdpklass.com/blogs/2026-11-30-Sample-Construction-Protocol-for-CMIE-Prowess-and-Exchange-Data-in-Indian-Finance-Research.html"
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root { --navy: #0a4275; --gold: #ffc107; --text: #1a1a1a; --muted: #555; }
+* { box-sizing: border-box; }
+body { font-family: 'Source Serif 4', Georgia, serif; color: var(--text); line-height: 1.65; margin: 0; background: #fff; }
+.container { max-width: 820px; margin: 0 auto; padding: 2rem 1.25rem; }
+header { border-bottom: 4px solid var(--navy); padding-bottom: 1rem; margin-bottom: 1.5rem; }
+.series { font-family: 'Source Sans 3', sans-serif; color: var(--navy); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.04em; text-transform: uppercase; }
+h1 { font-size: 1.85rem; line-height: 1.25; color: var(--navy); margin: 0.4rem 0 0.5rem; }
+.meta { font-family: 'Source Sans 3', sans-serif; font-size: 0.9rem; color: var(--muted); }
+h2 { font-size: 1.35rem; color: var(--navy); margin-top: 2rem; border-bottom: 1px solid #e0e0e0; padding-bottom: 0.3rem; }
+h3 { font-size: 1.1rem; color: var(--navy); }
+.callout { background: #f8f4e9; border-left: 4px solid var(--gold); padding: 1rem 1.25rem; margin: 1.25rem 0; font-family: 'Source Sans 3', sans-serif; font-size: 0.95rem; }
+.callout strong { color: var(--navy); }
+ul, ol { padding-left: 1.4rem; }
+li { margin-bottom: 0.4rem; }
+.toc { background: #f4f7fb; padding: 1rem 1.25rem; border-radius: 6px; font-family: 'Source Sans 3', sans-serif; font-size: 0.95rem; margin-bottom: 1.5rem; }
+.toc a { color: var(--navy); text-decoration: none; }
+.toc a:hover { text-decoration: underline; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #ddd; font-family: 'Source Sans 3', sans-serif; font-size: 0.85rem; color: var(--muted); }
+@media print {
+  body { font-size: 11pt; }
+  .container { max-width: 100%; padding: 0; }
+  .callout { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <div class="series">Research Series · Daily Briefing</div>
+  <h1>Sample Construction Protocol for CMIE Prowess and Exchange Data in Indian Finance Research</h1>
+  <div class="meta">Dr. Debasis Pahi | Ph.D. (IIT Kharagpur) | DrDPKlass | drdpklass.com<br>30 November 2026</div>
+</header>
+
+<div class="toc">
+  <strong>Contents</strong>
+  <ol>
+    <li><a href="#why">Why sample construction is the first place Indian archival papers fail</a></li>
+    <li><a href="#population">Defining the population and the feasible sample under Indian data constraints</a></li>
+    <li><a href="#prowess">Cleaning protocols for CMIE Prowess firm-year observations</a></li>
+    <li><a href="#exchange">Linking exchange price and volume files without introducing look-ahead bias</a></li>
+    <li><a href="#attrition">Documenting attrition and constructing a transparent attrition table</a></li>
+    <li><a href="#robustness">Robustness checks that address the most common reviewer objections to Indian samples</a></li>
+    <li><a href="#checklist">Closing checklist for the sample-construction stage</a></li>
+  </ol>
+</div>
+
+<p>Most desk rejections of Indian finance papers that use archival data are not caused by a weak idea. They are caused by a sample that cannot be defended. Reviewers at journals that regularly publish Indian evidence—Economic and Political Weekly, Journal of Corporate Finance, Emerging Markets Review, or the better Indian outlets—have learned to treat CMIE Prowess as a convenience sample whose coverage, vintage, and financial-firm filters change the economic interpretation of almost any coefficient. Exchange price files from the Bombay Stock Exchange or the National Stock Exchange introduce a second set of problems: non-trading days, corporate-action adjustments that are applied inconsistently, and look-ahead bias when researchers merge future returns with lagged accounting variables. This paper supplies a practical protocol that Indian finance scholars can run before they estimate a single regression. The protocol is designed for the constraints that actually bind in Indian universities: limited research assistance, shared CMIE licences, and the expectation that a replication package will be opened.</p>
+
+<p>Further reading on DrDPKlass: earlier notes on designing a robustness suite that anticipates reviewer attacks and on writing a pre-registration note for an archival study supply the estimation and commitment context; this paper focuses on the sample that both rest upon.</p>
+
+<h2 id="why">Why sample construction is the first place Indian archival papers fail</h2>
+
+<p>Prowess is the closest Indian analogue to Compustat, yet it is not a random draw from the universe of Indian firms. Choudhury (2001) documented that the distributional properties of samples extracted from Prowess are not stable across years and that balanced panels differ systematically from the full set of firm-years available in any given vintage. Subsequent users have confirmed that unlisted firms enter and exit the database according to commercial demand rather than according to a fixed sampling frame, that financial firms are sometimes retained and sometimes dropped without a documented rule, and that the number of observations with non-missing total assets can fall by more than 80 percent between consecutive fiscal years when the researcher does not restrict attention to listed companies. These are not minor data-cleaning details. They determine whether a result on leverage, investment, or governance can be interpreted as a statement about Indian corporate behaviour or only as a statement about the subset of firms that CMIE happened to track that year.</p>
+
+<p>Exchange data add a second failure mode. Price and volume series downloaded from the exchanges or from commercial vendors are usually adjusted for splits and bonuses, but the adjustment factor is often applied on the ex-date rather than on the record date, and researchers who merge the series with fiscal-year accounting data frequently introduce look-ahead bias by using a market-capitalisation figure that already incorporates information released after the fiscal year-end. Indian papers that survive desk review almost always contain an explicit attrition table and a sentence that states the vintage of the Prowess extract. Papers that omit both are usually returned with the single line “sample construction unclear.”</p>
+
+<div class="callout">
+<strong>Reviewer reality:</strong> A referee who has opened the replication package of an Indian archival paper will first look for the attrition table and the Prowess vintage statement. Absence of either is treated as evidence that the result is fragile.
+</div>
+
+<h2 id="population">Defining the population and the feasible sample under Indian data constraints</h2>
+
+<p>The first decision is conceptual, not mechanical. The researcher must write a one-sentence definition of the target population before any filter is applied. For most corporate-finance questions the natural population is “all non-financial firms that were listed on the Bombay Stock Exchange or the National Stock Exchange for at least one day during the fiscal year.” That definition already excludes unlisted firms (whose coverage in Prowess is known to be unstable), banks and non-banking financial companies (whose leverage ratios are not comparable), and firms that never listed. The feasible sample is the subset of that population for which the required variables are non-missing in the chosen vintage of Prowess and for which a reliable price series exists.</p>
+
+<p>Indian researchers often reverse the order: they download “all companies,” drop observations with missing assets, and then discover that the remaining sample is 60 percent manufacturing and 40 percent services in 2005 but 35 percent manufacturing and 65 percent services in 2018. The change is not an economic fact about Indian industry; it is an artefact of CMIE’s expanding coverage of IT and business-services firms. Stating the target population first forces the researcher to decide whether the question is about listed non-financial firms or about a particular sector. Once the decision is written, the filters become mechanical and can be documented in a single paragraph.</p>
+
+<p>A practical template for the population sentence is: “The sample comprises non-financial firms listed on the BSE or NSE with non-missing total assets, sales and the dependent variable in the December 2025 vintage of CMIE Prowess, fiscal years 2010–2024.” The sentence names the source, the vintage, the years and the exclusion. Reviewers can then judge whether the exclusion is reasonable for the question. Researchers who cannot write the sentence have not yet decided what their result is about.</p>
+
+<h2 id="prowess">Cleaning protocols for CMIE Prowess firm-year observations</h2>
+
+<p>Once the population is defined, the cleaning steps are standard but must be recorded in the order they are applied. The recommended sequence is:</p>
+
+<ol>
+  <li>Extract the December (or latest available) vintage of the “all companies” file and record the exact download date in the data appendix.</li>
+  <li>Drop financial firms using the Prowess industry codes for banks, NBFCs and insurance companies (typically codes beginning with 2 or 3, or the equivalent NIC mapping). Document the codes used.</li>
+  <li>Require non-missing total assets and sales. Winsorise or drop the top and bottom 1 percent of assets and sales only after the sample is restricted to listed firms; winsorising the full file mixes listed and unlisted observations and can change the tails.</li>
+  <li>Require the firm to appear in the exchange listing file for at least one day in the fiscal year. This step removes most of the unstable unlisted coverage.</li>
+  <li>Construct a balanced-panel indicator but do not force a balanced panel unless the research design requires it. Report both the unbalanced and the balanced counts in the attrition table.</li>
+  <li>Flag and exclude firm-years in which the fiscal year-end is not 31 March, or treat them as a separate subsample. Indian accounting standards allow other year-ends; mixing them without adjustment introduces measurement error in lagged variables.</li>
+</ol>
+
+<p>Each step should be implemented in code that can be shared. A research assistant who receives only an Excel file with “cleaned data” cannot reconstruct the filters when a referee asks for the count of observations lost at each stage. The code itself becomes part of the replication package. Researchers who perform the filters by hand in a spreadsheet almost always discover, months later, that they cannot reproduce the exact sample.</p>
+
+<div class="callout">
+<strong>Practical test:</strong> If the data appendix cannot state the exact number of firm-years lost at each of the six steps above, the sample is not yet defensible.
+</div>
+
+<h2 id="exchange">Linking exchange price and volume files without introducing look-ahead bias</h2>
+
+<p>Market-based variables—returns, volatility, market capitalisation, liquidity—must be constructed from exchange files rather than taken from Prowess when the research design requires daily or monthly precision. The linking protocol has three rules.</p>
+
+<p>First, match on the permanent identifier (BSE scrip code or NSE symbol) rather than on company name. Name changes and mergers produce false non-matches when the string is used. Maintain a cross-walk file that records every identifier change observed during the sample period.</p>
+
+<p>Second, construct the market-capitalisation figure used as a control or as a dependent variable from the closing price on the last trading day of the fiscal year, adjusted for any corporate action that has an ex-date on or before that day. Do not use a market-capitalisation number that already incorporates information released in the first quarter of the following fiscal year. The common error is to download an “adjusted” series that has been restated with later split factors and then to merge it with lagged accounting data.</p>
+
+<p>Third, for return-based dependent variables, compute the return from the last trading day of fiscal year t to the last trading day of fiscal year t+1, and ensure that the accounting variables from year t are measured before the start of the return window. Indian papers that regress next-year returns on contemporaneous earnings frequently fail this timing test. The fix is mechanical: lag the accounting variables by one fiscal year and state the timing in the variable-definition table.</p>
+
+<p>Volume and liquidity measures raise a smaller but related issue. Indian exchanges report zero-volume days. Researchers who drop those days before computing average daily volume introduce a selection effect that is correlated with firm size. The safer practice is to retain the zero-volume days and to report both the proportion of zero-volume days and the average volume conditional on positive volume. Reviewers who specialise in emerging-market microstructure expect both numbers.</p>
+
+<h2 id="attrition">Documenting attrition and constructing a transparent attrition table</h2>
+
+<p>An attrition table is the single most effective defence against the charge that the sample is selected. A usable table has five columns: step number, description of the filter, number of firm-years remaining, percentage of the previous step, and a one-sentence economic rationale. The first row is the raw extract; the last row is the estimation sample. Intermediate rows show the loss from dropping financial firms, requiring non-missing assets, requiring listing, and requiring the dependent variable.</p>
+
+<p>The table should appear in the paper, not only in an online appendix. Reviewers who must open a separate file to find the attrition numbers treat the omission as a signal that the numbers are unfavourable. When the estimation sample is less than 40 percent of the listed non-financial population, the paper must contain a short paragraph that compares the industry and size distribution of the estimation sample with the distribution of the listed universe. Large differences require either a reweighting exercise or an explicit statement that the result applies only to the larger firms that survive the filters.</p>
+
+<p>Researchers who work with multiple dependent variables should produce one attrition table per dependent variable or a single table that shows the intersection sample. The latter is usually cleaner when the paper reports several specifications on the same observations. In either case the code that generates the table must be included in the replication package so that a referee can verify the counts.</p>
+
+<div class="callout">
+<strong>Minimum standard:</strong> Every Indian archival paper that uses Prowess should contain an attrition table that begins with the raw extract and ends with the estimation sample, together with the exact vintage of the extract.
+</div>
+
+<h2 id="robustness">Robustness checks that address the most common reviewer objections to Indian samples</h2>
+
+<p>Even a clean attrition table does not exhaust the objections that experienced referees raise. The protocol therefore includes four standard robustness checks that can be reported in a single table or in the online appendix.</p>
+
+<ul>
+  <li>Re-estimate the main specification on the balanced panel of firms that appear in every year. If the coefficient changes sign or loses significance, the result is driven by entry and exit; the paper must discuss whether that entry and exit is economically meaningful.</li>
+  <li>Restrict the sample to firms that were already listed in the first year of the panel. This removes firms that listed later and whose early observations may be affected by IPO underpricing or by selective reporting.</li>
+  <li>Drop the largest 5 percent of firms by assets or by market capitalisation. Indian results on governance or on investment are sometimes driven by a handful of business-group firms; the check shows whether the result survives their exclusion.</li>
+  <li>Re-run the filters on an earlier vintage of Prowess (for example, the extract from two years earlier) and report whether the coefficient remains inside the original confidence interval. Large changes indicate that the result is sensitive to CMIE’s retrospective revisions.</li>
+</ul>
+
+<p>None of these checks is a substitute for a well-defined population. They are insurance against the specific objections that Indian-finance referees have learned to raise. Researchers who include all four in the initial submission rarely receive a revise-and-resubmit that asks only for more sample description. Researchers who omit them frequently spend the first round of revision reconstructing the attrition table they should have built before submission.</p>
+
+<p>A final practical note concerns research assistance. Most Indian commerce departments do not employ full-time research assistants who can be trusted to maintain a clean cross-walk of identifiers across years. The protocol above can be executed by a single doctoral student in two to three weeks if the code is written from the start rather than reverse-engineered from an Excel file. The investment is recovered the first time a referee asks for the count of observations lost when financial firms are dropped.</p>
+
+<h2 id="checklist">Closing checklist for the sample-construction stage</h2>
+
+<p>Before the first regression is estimated, the researcher should be able to answer yes to each of the following:</p>
+
+<ul>
+  <li>A one-sentence definition of the target population has been written and appears in the data section.</li>
+  <li>The exact vintage and download date of the Prowess extract are recorded.</li>
+  <li>Financial firms have been dropped using documented industry codes.</li>
+  <li>An attrition table that begins with the raw extract and ends with the estimation sample is ready for the paper.</li>
+  <li>Market-capitalisation and return variables are timed so that no look-ahead bias is introduced.</li>
+  <li>The four standard robustness checks (balanced panel, pre-existing listed firms, drop largest firms, earlier vintage) have been coded and can be produced on request.</li>
+  <li>The code that implements every filter is stored in a form that can be shared as part of a replication package.</li>
+</ul>
+
+<p>Indian archival finance research will continue to rely on CMIE Prowess and on exchange files for the foreseeable future. The quality of the resulting evidence depends less on the availability of new data sources than on the discipline with which existing sources are turned into a defensible sample. The protocol above is one way to impose that discipline before the estimation begins.</p>
+
+<footer>
+  <p>© Dr. Debasis Pahi | Ph.D. (IIT Kharagpur) | DrDPKlass | <a href="https://drdpklass.com">drdpklass.com</a></p>
+  <p>Part of the daily Research Series. All content original.</p>
+</footer>
+</div>
+</body>
+</html>
