@@ -90,3 +90,4 @@ Before publishing a new post, reject any theme_key that is already listed (exact
 | 2026-11-28 | policy | policy|ULI-Account-Aggregator|MSME-first-time-friction |
 | 2026-11-29 | career | career|reference-letters|shortlist-survival |
 | 2026-11-30 | research | research|sample-construction|cmie-prowess-exchange |
+| 2026-12-01 | esg | esg|BRSR-Core-midcap|assurance-quality-signals |
