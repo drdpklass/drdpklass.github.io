@@ -21,3 +21,4 @@
 | 2026-12-03 | teaching | Pre-Submission Rubric Walkthroughs in Indian Commerce: A Protocol That Stops First-Generation Students from Discovering the Criteria After the Deadline | 2026-12-03-Pre-Submission-Rubric-Walkthroughs-Indian-Commerce-First-Generation-Students.html |
 | 2026-12-04 | ai | Citation Integrity Protocol for GenAI-Assisted Literature Reviews in Indian Finance Research | 2026-12-04-Citation-Integrity-Protocol-for-GenAI-Assisted-Literature-Reviews-in-Indian-Finance-Research.html |
 | 2026-12-05 | policy | RBI Draft Framework on Bank Bond Issuance: Liquidity Relief versus Deposit Mobilisation Discipline | 2026-12-05-RBI-Draft-Framework-on-Bank-Bond-Issuance-Liquidity-Relief-versus-Deposit-Mobilisation-Discipline.html |
+| 2026-12-06 | career | First 90 Days After Joining an Indian Commerce Faculty: A Survival and Signal Protocol | 2026-12-06-First-90-Days-After-Joining-an-Indian-Commerce-Faculty-Survival-and-Signal-Protocol.html |
