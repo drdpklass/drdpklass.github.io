@@ -95,3 +95,4 @@ Before publishing a new post, reject any theme_key that is already listed (exact
 | 2026-12-03 | teaching | teaching|pre-submission-rubrics|first-gen-criteria-clarity |
 | 2026-12-04 | ai | ai|literature-integrity|citation-protocol-finance-research |
 | 2026-12-05 | policy | policy|RBI-bank-bond-framework|deposit-credit-gap-liquidity |
+| 2026-12-06 | career | career|first-90-days|survival-signal-protocol |
