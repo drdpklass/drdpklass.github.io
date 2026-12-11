@@ -1,1 +1,227 @@
-$(cat /tmp/model_card_post.html)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Model Card Protocol for GenAI Tools Deployed in Indian Finance Operations | DrDPKlass</title>
+<meta name="description" content="A practical model-card protocol that lets Indian finance controllers document, test and govern GenAI tools under the RBI RAAI Guidance before deployment.">
+<link rel="canonical" href="https://drdpklass.com/blogs/2026-12-11-Model-Card-Protocol-for-GenAI-Tools-Deployed-in-Indian-Finance-Operations.html">
+<meta property="og:title" content="Model Card Protocol for GenAI Tools Deployed in Indian Finance Operations | DrDPKlass">
+<meta property="og:description" content="A practical model-card protocol that lets Indian finance controllers document, test and govern GenAI tools under the RBI RAAI Guidance before deployment.">
+<meta property="og:url" content="https://drdpklass.com/blogs/2026-12-11-Model-Card-Protocol-for-GenAI-Tools-Deployed-in-Indian-Finance-Operations.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DrDPKlass">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Model Card Protocol for GenAI Tools Deployed in Indian Finance Operations",
+  "description": "A practical model-card protocol that lets Indian finance controllers document, test and govern GenAI tools under the RBI RAAI Guidance before deployment.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Debasis Pahi",
+    "affiliation": "IIT Kharagpur"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DrDPKlass",
+    "url": "https://drdpklass.com"
+  },
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://drdpklass.com/blogs/2026-12-11-Model-Card-Protocol-for-GenAI-Tools-Deployed-in-Indian-Finance-Operations.html"
+  },
+  "url": "https://drdpklass.com/blogs/2026-12-11-Model-Card-Protocol-for-GenAI-Tools-Deployed-in-Indian-Finance-Operations.html"
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root { --navy: #0a4275; --gold: #ffc107; --text: #1a1a1a; --muted: #555; }
+* { box-sizing: border-box; }
+body { font-family: 'Source Serif 4', Georgia, serif; color: var(--text); line-height: 1.65; margin: 0; background: #fff; }
+.container { max-width: 820px; margin: 0 auto; padding: 2rem 1.25rem; }
+header { border-bottom: 4px solid var(--navy); padding-bottom: 1rem; margin-bottom: 1.5rem; }
+.series { font-family: 'Source Sans 3', sans-serif; color: var(--navy); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.04em; text-transform: uppercase; }
+h1 { font-size: 1.85rem; line-height: 1.25; color: var(--navy); margin: 0.4rem 0 0.5rem; }
+.meta { font-family: 'Source Sans 3', sans-serif; font-size: 0.9rem; color: var(--muted); }
+h2 { font-size: 1.35rem; color: var(--navy); margin-top: 2rem; border-bottom: 1px solid #e0e0e0; padding-bottom: 0.3rem; }
+h3 { font-size: 1.1rem; color: var(--navy); }
+.callout { background: #f8f4e9; border-left: 4px solid var(--gold); padding: 1rem 1.25rem; margin: 1.25rem 0; font-family: 'Source Sans 3', sans-serif; font-size: 0.95rem; }
+.callout strong { color: var(--navy); }
+ul, ol { padding-left: 1.4rem; }
+li { margin-bottom: 0.4rem; }
+.toc { background: #f4f7fb; padding: 1rem 1.25rem; border-radius: 6px; font-family: 'Source Sans 3', sans-serif; font-size: 0.95rem; margin-bottom: 1.5rem; }
+.toc a { color: var(--navy); text-decoration: none; }
+.toc a:hover { text-decoration: underline; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #ddd; font-family: 'Source Sans 3', sans-serif; font-size: 0.85rem; color: var(--muted); }
+@media print {
+  body { font-size: 11pt; }
+  .container { max-width: 100%; padding: 0; }
+  .callout { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <div class="series">AI & Business Series · Daily Briefing</div>
+  <h1>Model Card Protocol for GenAI Tools Deployed in Indian Finance Operations</h1>
+  <div class="meta">Dr. Debasis Pahi | Ph.D. (IIT Kharagpur) | DrDPKlass | drdpklass.com<br>11 December 2026</div>
+</header>
+
+<div class="toc">
+  <strong>Contents</strong>
+  <ol>
+    <li><a href="#why">Why a finance-grade model card is now a control requirement</a></li>
+    <li><a href="#raai">Linking the protocol to the RBI RAAI Guidance</a></li>
+    <li><a href="#contents">Mandatory sections of a GenAI model card for Indian finance</a></li>
+    <li><a href="#build">Building the card before any production use</a></li>
+    <li><a href="#test">Task-specific testing and residual-risk statements</a></li>
+    <li><a href="#own">Ownership, versioning and living-card discipline</a></li>
+    <li><a href="#third">Third-party and foundation-model special rules</a></li>
+    <li><a href="#fail">Common failure modes still seen in Indian finance teams</a></li>
+    <li><a href="#checklist">Closing field checklist for controllers and model-risk owners</a></li>
+  </ol>
+</div>
+
+<p>On 10 December 2026 the Reserve Bank of India released its Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector. The document is principle-based and deliberately non-prescriptive on timelines, yet it places clear expectations on boards, on human oversight, on third-party dependencies, on customer protection and on the ability to intervene or shut down autonomous systems. For finance controllers, treasury heads, credit-risk managers and internal-audit teams the immediate practical question is how to turn those principles into an auditable artefact that can be shown to a board committee, an external auditor or an RBI inspection team.</p>
+
+<p>A model card is that artefact. Originally popularised as a short, structured summary of a machine-learning model’s intended use, training data, performance and known limitations, the concept travels well to generative AI once it is expanded to cover prompt layers, retrieval sources, human-in-the-loop points and residual hallucination rates. In Indian finance operations the card must also record data-localisation constraints, language-mix behaviour (English, Hindi and regional languages) and the specific controls required by the RAAI Guidance. This paper sets out a lightweight but complete protocol that a mid-sized bank, NBFC or corporate finance function can adopt without building a new model-risk department.</p>
+
+<p>Further reading on DrDPKlass: earlier notes on containing shadow GenAI and on writing board papers that separate productivity claims from control gaps supply complementary framing; this paper focuses on the model-card document itself and the sequence that keeps it current.</p>
+
+<h2 id="why">Why a finance-grade model card is now a control requirement</h2>
+
+<p>Traditional model-risk management in Indian banks already requires documentation for credit-scoring, valuation and market-risk models. Generative tools break several assumptions of that framework. A single foundation model can be prompted for dozens of distinct tasks—cash-flow narrative, variance commentary, contract clause extraction, customer-query drafting—each with different residual risks. The same model may be accessed through a vendor API whose weights and training data are not disclosed. Output is free text rather than a scored number, so classic performance metrics do not map directly. Without a short, living card for each material use case, the finance function cannot answer three basic questions an inspector or audit committee will ask: what exactly is this tool allowed to do, what evidence shows it does that task acceptably, and who can stop it if it starts producing material errors.</p>
+
+<p>The cost of missing documentation is asymmetric. A single hallucinated figure that reaches a board pack or a regulatory return can trigger restatement, reputational damage and personal accountability for the controller. Conversely, a completed model card that records residual risk, human-review points and a kill-switch owner gives the board a concrete basis on which to approve or reject the use case. The protocol therefore treats the card as a control of equal standing to a data-lineage file or a reconciliations sign-off matrix.</p>
+
+<div class="callout">
+<strong>Controller’s test:</strong> If you cannot, within five minutes, open the current model card for any GenAI tool that touches numbers destined for the board or a regulator and point to the residual-risk statement and the named human owner, the control is not yet operating.
+</div>
+
+<h2 id="raai">Linking the protocol to the RBI RAAI Guidance</h2>
+
+<p>The RAAI Guidance, issued on 10 December 2026, expects regulated entities to maintain a board-approved AI strategy and policy, to establish clear accountability, to protect customers, to manage third-party dependencies and to retain the ability to intervene in or terminate autonomous systems. It does not mandate a particular document format. A finance-grade model card satisfies several of those expectations simultaneously:</p>
+
+<ul>
+  <li>It records the approved use case and the out-of-scope uses, supporting the “clear boundaries” principle.</li>
+  <li>It names the business owner, the model-risk owner and the kill-switch owner, supporting accountability.</li>
+  <li>It documents the human-review points and the residual hallucination or error rate after those reviews, supporting customer-protection and reliability principles.</li>
+  <li>It captures the vendor, the data-residency arrangement and the contractual right to audit or exit, supporting third-party oversight.</li>
+  <li>It includes a one-page residual-risk statement that the board or the relevant committee can minute when it approves the use case.</li>
+</ul>
+
+<p>Because the Guidance is principle-based and allows entities to calibrate controls to size and complexity, a mid-sized NBFC or a corporate treasury can use a shorter card than a large bank, provided every material element is still present. The protocol below is written for that middle ground: complete enough for an RBI inspection, light enough that a finance team of ten people can maintain it.</p>
+
+<h2 id="contents">Mandatory sections of a GenAI model card for Indian finance</h2>
+
+<p>A usable card fits on four to six pages. The sections that must appear are:</p>
+
+<ol>
+  <li><strong>Identity and ownership.</strong> Tool name and version, vendor or internal build, business owner (usually the process owner), model-risk owner (usually risk or finance-control), and kill-switch owner. Date of last review.</li>
+  <li><strong>Intended use and explicit exclusions.</strong> The precise tasks for which the tool is approved (for example, “draft first-pass variance commentary for the monthly management pack; human must edit and sign off”). Explicit list of forbidden uses (for example, “must not generate final numbers for regulatory returns or board packs without independent recalculation”).</li>
+  <li><strong>Architecture summary.</strong> Foundation model family, whether retrieval-augmented generation is used, which internal knowledge bases are connected, prompt-library version, and any fine-tuning or parameter-efficient adaptation performed on Indian data.</li>
+  <li><strong>Data and residency.</strong> Sources of prompts and retrieved documents, confirmation that customer personal data is not sent to the model unless a lawful basis and localisation arrangement exist, and the geographic location of processing.</li>
+  <li><strong>Performance and residual risk.</strong> Task-specific metrics (hallucination rate on a held-out set of Indian finance documents, faithfulness to source, factual error rate after human review). A short residual-risk statement: “After the mandated human review, residual material-error rate is estimated at X per cent; the owner accepts this residual for the stated use case.”</li>
+  <li><strong>Human controls and kill switch.</strong> Exact points at which a human must review or edit, the authority and procedure to disable the tool within minutes, and the fallback process that continues the business activity without the GenAI tool.</li>
+  <li><strong>Monitoring and triggers for re-review.</strong> Metrics watched weekly or monthly, and the events (vendor model update, regulatory change, material error incident) that force an immediate card update.</li>
+  <li><strong>Approvals and version history.</strong> Sign-off by the business owner and the model-risk owner, date, and a one-line change log.</li>
+</ol>
+
+<p>These eight sections cover the information an inspector, an external auditor or a board member needs. Anything longer becomes a full model-development document that few finance teams will keep current.</p>
+
+<h2 id="build">Building the card before any production use</h2>
+
+<p>The protocol forbids production use until the card exists and has been signed. The sequence is short:</p>
+
+<ul>
+  <li>The business owner drafts sections 1–4 and 6 using a standard template kept in the controlled finance-policy folder.</li>
+  <li>A small evaluation set of 30–50 real Indian finance documents (management-pack extracts, contract clauses, customer queries in English and Hindi) is run through the tool. Results are scored for factual accuracy, completeness and language appropriateness. The scores populate section 5.</li>
+  <li>The model-risk owner reviews the residual-risk statement and the kill-switch procedure, then co-signs.</li>
+  <li>For any use case that can affect customers or regulatory numbers, the relevant committee (credit, ALCO or audit committee) minutes the approval and the residual risk it has accepted. The minute reference is added to the card.</li>
+</ul>
+
+<p>Most mid-sized teams complete the first card for a new tool in three to five working days. Subsequent cards for similar tools take less time because the template and the evaluation method are already familiar.</p>
+
+<div class="callout">
+<strong>Practical tip:</strong> Keep the evaluation set in a locked folder that is refreshed every quarter with new real documents. Do not let the vendor supply the only test cases; Indian language mix, local regulatory phrasing and internal chart-of-accounts names are the cases that most often expose residual error.
+</div>
+
+<h2 id="test">Task-specific testing and residual-risk statements</h2>
+
+<p>Generic benchmarks such as MMLU or FinanceBench are useful background but insufficient for a finance card. The protocol requires at least one task-specific test:</p>
+
+<ul>
+  <li>For narrative generation (variance commentary, MD&A drafts): percentage of material numerical claims that cannot be traced to the source data pack after human review.</li>
+  <li>For extraction tasks (contract clauses, invoice fields): precision and recall on a labelled set of Indian contracts, plus a count of critical fields that were silently omitted.</li>
+  <li>For customer-facing drafts: rate of responses that a compliance reviewer marks as misleading or incomplete, plus a language-quality score for Hindi and major regional languages if those are in scope.</li>
+</ul>
+
+<p>The residual-risk statement must be quantitative where possible and must name the human control that reduces the raw model error to the residual figure. “The model sometimes hallucinates” is not acceptable; “Raw hallucination rate on the 40-document test set was 12 per cent; after the mandatory controller review the residual material-error rate accepted by the owner is 1 per cent” is acceptable. The statement is what the board minutes and what the auditor later samples.</p>
+
+<h2 id="own">Ownership, versioning and living-card discipline</h2>
+
+<p>A card that is written once and filed is useless. The protocol therefore imposes three lightweight disciplines:</p>
+
+<ul>
+  <li>Every material change—vendor model update, addition of a new knowledge base, change in human-review depth—creates a new version. The previous version is retained for the same period as other finance-control documents (normally seven years).</li>
+  <li>The business owner re-confirms the residual-risk numbers at least quarterly by re-running a sample of the evaluation set. The confirmation is logged on the card.</li>
+  <li>Any incident in which a GenAI output reached a board pack or a customer with a material error triggers an immediate re-review, even if the quarterly cycle is not due. The incident reference is added to the version history.</li>
+</ul>
+
+<p>These rules keep the card aligned with the living nature of foundation models without creating a heavy change-management bureaucracy.</p>
+
+<h2 id="third">Third-party and foundation-model special rules</h2>
+
+<p>Most Indian finance teams will use vendor APIs rather than train their own models. The card must therefore contain four extra lines that pure internal models do not need:</p>
+
+<ul>
+  <li>Vendor name, contract reference and the contractual right to receive advance notice of material model changes.</li>
+  <li>Data-residency and sub-processor list, confirming compliance with any applicable localisation or cross-border rules.</li>
+  <li>The vendor’s own model card or system card (attached or linked) and a short note on any gaps relative to the eight mandatory sections above.</li>
+  <li>Exit and fallback plan: how the process continues if the vendor API is unavailable for more than a stated number of hours.</li>
+</ul>
+
+<p>These lines directly support the third-party and resilience expectations in the RAAI Guidance and give the controller a concrete document to show when an inspector asks about concentration risk on a single foundation-model provider.</p>
+
+<h2 id="fail">Common failure modes still seen in Indian finance teams</h2>
+
+<p>Several patterns appear when teams first adopt the protocol.</p>
+
+<ul>
+  <li><strong>Card written after go-live.</strong> The tool is already in daily use; the card is prepared only when an auditor asks. The protocol forbids this sequence. Production use starts only after co-signature.</li>
+  <li><strong>Generic residual-risk language.</strong> The card says “risk is managed by human review” without numbers or named reviewers. Inspectors treat this as incomplete. The residual-risk statement must be quantitative and name the role that performs the review.</li>
+  <li><strong>No kill-switch owner.</strong> The card lists a business owner but no individual who has tested the disable procedure in the last quarter. The RAAI Guidance’s emphasis on intervention capability makes this gap material.</li>
+  <li><strong>Vendor card accepted as sufficient.</strong> The team attaches the vendor’s glossy system card and stops. The protocol requires the finance-specific residual-risk numbers and the Indian-language or localisation notes that the vendor card almost never contains.</li>
+  <li><strong>Shadow tools omitted.</strong> Personal ChatGPT or Copilot instances used for “quick drafts” never receive a card. The living GenAI-use register (covered in earlier DrDPKlass notes) must feed the model-card inventory; any tool that can affect numbers or customer text is in scope.</li>
+</ul>
+
+<p>Teams that run a short monthly “card hygiene” check—confirming that every entry in the use register has a current card—catch these failures before they reach an inspection.</p>
+
+<h2 id="checklist">Closing field checklist for controllers and model-risk owners</h2>
+
+<p>Use this checklist before approving any new GenAI tool and at each quarterly re-confirmation:</p>
+
+<ul>
+  <li>Does a signed model card exist that covers the eight mandatory sections?</li>
+  <li>Is the residual-risk statement quantitative and accepted in writing by the named owner?</li>
+  <li>Has the kill-switch procedure been tested in the last 90 days and is the owner named?</li>
+  <li>For third-party tools, are data-residency, change-notification and exit arrangements recorded?</li>
+  <li>Does the evaluation set contain real Indian finance documents, including at least one non-English sample if the use case requires it?</li>
+  <li>Is the card version-controlled and retained with other finance-control documents?</li>
+  <li>Has the relevant committee (or the controller for lower-risk uses) minuted acceptance of the residual risk?</li>
+  <li>Is the tool listed on the living GenAI-use register with a link to the current card?</li>
+</ul>
+
+<p>A controller who can answer “yes” to every item has converted the RAAI Guidance’s principles into an operating control that Indian finance teams can actually maintain. The model card does not eliminate residual risk; it makes the residual risk visible, owned and reviewable—the minimum standard the new Guidance expects and the practical standard that protects both the institution and the individuals who sign the numbers.</p>
+
+<footer>
+  <p>© Dr. Debasis Pahi | Ph.D. (IIT Kharagpur) | DrDPKlass | drdpklass.com<br>
+  AI & Business Series · Published 11 December 2026</p>
+</footer>
+</div>
+</body>
+</html>
