@@ -1,3 +1,4 @@
 Date | Field | theme_key
 2026-12-13 | Career & Interview Tips | career|job-talk|structure-constraints-selection-committee
 2026-12-11 | AI & Business | ai|genai-model-cards|raai-guidance-finance-ops
+2026-12-14 | Research | research|robustness|identification-vs-spec-search
