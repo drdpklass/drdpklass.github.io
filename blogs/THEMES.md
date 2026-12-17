@@ -1,4 +1,5 @@
 Date | Field | theme_key
+2026-12-17 | Teaching | teaching|peer-review|load-manageable-calibration
 2026-12-16 | SDGs | sdgs|food-systems|sdg2-sdg12-evidence-gaps
 2026-12-15 | ESG | esg|ERP-standalone-reforms|board-cfo-readiness-divergence
 2026-12-13 | Career & Interview Tips | career|job-talk|structure-constraints-selection-committee
