@@ -1,4 +1,5 @@
 const POSTS_A = [
+  ["2026-12-18","18 Dec 2026","ai","AI & Business","tag-ai","Risk-Tier and Kill-Switch Protocol for GenAI under the RBI RAAI Guidance","blogs/2026-12-18-Risk-Tier-and-Kill-Switch-Protocol-for-GenAI-under-the-RBI-RAAI-Guidance.html"],
   ["2026-12-17","17 Dec 2026","teaching","Teaching","tag-teaching","Peer Calibration Protocols for Large Indian Commerce Classrooms That Keep Assessment Load Manageable","blogs/2026-12-17-Peer-Calibration-Protocols-for-Large-Indian-Commerce-Classrooms-That-Keep-Assessment-Load-Manageable.html"],
   ["2026-12-16","16 Dec 2026","sdgs","SDGs","tag-sdgs","Campus Food Systems Evidence Protocol Separating Canteen Metrics from SDG 2 and SDG 12 Contribution","blogs/2026-12-16-Campus-Food-Systems-Evidence-Protocol-Separating-Canteen-Metrics-from-SDG-2-and-SDG-12-Contribution.html"],
   ["2026-12-15","15 Dec 2026","esg","ESG","tag-esg","SEBI ESG Rating Provider Reforms: Board and CFO Readiness Protocol for Rating Divergence","blogs/2026-12-15-SEBI-ESG-Rating-Provider-Reforms-Board-and-CFO-Readiness-Protocol-for-Rating-Divergence.html"],
