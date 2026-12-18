@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Risk-Tier and Kill-Switch Protocol for GenAI under the RBI RAAI Guidance | DrDPKlass</title>
+<meta name="description" content="Protocol for Indian finance teams to set RBI RAAI risk tiers, build tested kill switches, and quantify GenAI residual hallucination before board approval.">
+<link rel="canonical" href="https://drdpklass.com/blogs/2026-12-18-Risk-Tier-and-Kill-Switch-Protocol-for-GenAI-under-the-RBI-RAAI-Guidance.html">
+<meta property="og:title" content="Risk-Tier and Kill-Switch Protocol for GenAI under the RBI RAAI Guidance | DrDPKlass">
+<meta property="og:description" content="Protocol for Indian finance teams to set RBI RAAI risk tiers, build tested kill switches, and quantify GenAI residual hallucination before board approval.">
+<meta property="og:url" content="https://drdpklass.com/blogs/2026-12-18-Risk-Tier-and-Kill-Switch-Protocol-for-GenAI-under-the-RBI-RAAI-Guidance.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DrDPKlass">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Risk-Tier and Kill-Switch Protocol for GenAI under the RBI RAAI Guidance",
+  "description": "Protocol for Indian finance teams to set RBI RAAI risk tiers, build tested kill switches, and quantify GenAI residual hallucination before board approval.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Debasis Pahi",
+    "affiliation": "IIT Kharagpur"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DrDPKlass",
+    "url": "https://drdpklass.com"
+  },
+  "datePublished": "2026-12-18",
+  "dateModified": "2026-12-18",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://drdpklass.com/blogs/2026-12-18-Risk-Tier-and-Kill-Switch-Protocol-for-GenAI-under-the-RBI-RAAI-Guidance.html"
+  },
+  "url": "https://drdpklass.com/blogs/2026-12-18-Risk-Tier-and-Kill-Switch-Protocol-for-GenAI-under-the-RBI-RAAI-Guidance.html"
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root { --navy: #0a4275; --gold: #ffc107; --text: #1a1a1a; --muted: #555; }
+* { box-sizing: border-box; }
+body { font-family: 'Source Serif 4', Georgia, serif; color: var(--text); line-height: 1.65; margin: 0; background: #fff; }
+.container { max-width: 820px; margin: 0 auto; padding: 2rem 1.25rem; }
+header { border-bottom: 4px solid var(--navy); padding-bottom: 1rem; margin-bottom: 1.5rem; }
+.series { font-family: 'Source Sans 3', sans-serif; color: var(--navy); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.04em; text-transform: uppercase; }
+h1 { font-size: 1.85rem; line-height: 1.25; color: var(--navy); margin: 0.4rem 0 0.5rem; }
+.meta { font-family: 'Source Sans 3', sans-serif; font-size: 0.9rem; color: var(--muted); }
+h2 { font-size: 1.35rem; color: var(--navy); margin-top: 2rem; border-bottom: 1px solid #e0e0e0; padding-bottom: 0.3rem; }
+h3 { font-size: 1.1rem; color: var(--navy); }
+.callout { background: #f8f4e9; border-left: 4px solid var(--gold); padding: 1rem 1.25rem; margin: 1.25rem 0; font-family: 'Source Sans 3', sans-serif; font-size: 0.95rem; }
+.callout strong { color: var(--navy); }
+ul, ol { padding-left: 1.4rem; }
+li { margin-bottom: 0.4rem; }
+.toc { background: #f4f7fb; padding: 1rem 1.25rem; border-radius: 6px; font-family: 'Source Sans 3', sans-serif; font-size: 0.95rem; margin-bottom: 1.5rem; }
+.toc a { color: var(--navy); text-decoration: none; }
+.toc a:hover { text-decoration: underline; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #ddd; font-family: 'Source Sans 3', sans-serif; font-size: 0.85rem; color: var(--muted); }
+@media print {
+  body { font-size: 11pt; }
+  .container { max-width: 100%; padding: 0; }
+  .callout { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <div class="series">AI & Business Series · Daily Briefing</div>
+  <h1>Risk-Tier and Kill-Switch Protocol for GenAI under the RBI RAAI Guidance</h1>
+  <div class="meta">Dr. Debasis Pahi | Ph.D. (IIT Kharagpur) | DrDPKlass | drdpklass.com<br>18 December 2026</div>
+</header>
+
+<div class="toc">
+  <strong>Contents</strong>
+  <ol>
+    <li><a href="#why">Why risk tiers and kill switches became non-negotiable after 10 December 2026</a></li>
+    <li><a href="#map">Mapping RAAI risk categories to concrete Indian finance use cases</a></li>
+    <li><a href="#kill">Designing a kill-switch and intervention procedure that actually works</a></li>
+    <li><a href="#genai">GenAI-specific output controls and residual-hallucination statements</a></li>
+    <li><a href="#board">Board paper and minute language that satisfies the Guidance</a></li>
+    <li><a href="#third">Third-party agentic systems and concentration-risk controls</a></li>
+    <li><a href="#monitor">Monitoring, incident reporting and re-validation triggers</a></li>
+    <li><a href="#checklist">Closing field checklist for controllers, CROs and audit chairs</a></li>
+  </ol>
+</div>
+
+<p>On 10 December 2026 the Reserve Bank of India issued its Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector. The document is principle-based and non-prescriptive on timelines, yet it expects boards to approve an AI strategy and policy, entities to classify AI applications into low, medium and high-risk tiers, the ability to intervene in or terminate autonomous systems including through a kill-switch, and controls for generative outputs that can be hallucinated or incomplete. For Indian banks, NBFCs and corporate finance functions the practical question is how to turn these expectations into an auditable protocol a controller or inspection team can open in five minutes.</p>
+
+<p>This paper supplies that protocol. It focuses on risk-tier classification that drives different levels of testing and approval, and on a kill-switch procedure that has been tested, named and timed. It also addresses residual-risk statements for generative tools. The earlier DrDPKlass note on model cards supplies the documentation artefact; this note supplies the decision and intervention layer. Further reading on containing shadow GenAI and on testing AI-assisted working papers provides complementary framing.</p>
+
+<h2 id="why">Why risk tiers and kill switches became non-negotiable after 10 December 2026</h2>
+
+<p>Traditional model-risk management in Indian banks already requires documentation and independent validation for credit-scoring, valuation and market-risk models. Generative and agentic tools break several assumptions: a single foundation model can be prompted for dozens of tasks, may be accessed through a vendor API whose weights are undisclosed, and produces free text or actions rather than scored numbers. Without an explicit risk tier that determines testing depth and approval seniority, and without a tested procedure to stop the system within minutes, the finance function cannot answer the three questions an RBI inspection team or audit committee will ask: what tier has this use case been assigned and why, who can disable it and how long does that take, and what residual error rate has the owner accepted after human review.</p>
+
+<p>The cost of missing these controls is asymmetric. A single hallucinated figure that reaches a board pack, a regulatory return or a customer communication can trigger restatement and personal accountability. Conversely, a completed risk-tier memo and a tested kill-switch log give the board a concrete basis on which to approve or reject the use case under the RAAI Guidance. The protocol treats the tier assignment and the kill-switch test as controls of equal standing to a data-lineage file or a reconciliations sign-off matrix.</p>
+
+<div class="callout">
+<strong>Controller’s test:</strong> If you cannot, within five minutes, open the current risk-tier assignment for any material GenAI tool and point to both the residual-risk statement and the named individual who last tested the kill switch, the control is not yet operating.
+</div>
+
+<h2 id="map">Mapping RAAI risk categories to concrete Indian finance use cases</h2>
+
+<p>The RAAI Guidance expects entities to classify AI applications into low, medium and high-risk categories based on materiality and potential impact. Factors include the number and nature of customers or transactions affected, the financial consequences of an incorrect output, influence on access to financial services, sensitivity of information, degree of autonomy, and whether the outcome can be reversed. Higher-risk applications should face more rigorous assessment, testing and monitoring. The protocol translates these factors into three practical tiers that Indian finance teams can apply without creating a new model-risk department.</p>
+
+<ul>
+  <li><strong>Low-risk.</strong> Internal document summarisation or first-pass drafting where no number reaches a customer, a regulator or the board without independent recalculation and human sign-off. Example: a tool that drafts variance commentary for the monthly management pack; the controller must edit and sign. Autonomy is zero; reversal is immediate. Testing can be limited to a 30-document Indian-language evaluation set refreshed quarterly. Approval sits with the process owner and the finance-control function.</li>
+  <li><strong>Medium-risk.</strong> Tools that extract structured data from contracts or invoices, generate customer-facing draft responses that a compliance reviewer must clear, or assist in credit-file assembly where the final decision remains human. Example: clause extraction from MSME loan agreements that feeds a credit memo. Autonomy is limited; residual error can affect a customer decision if the human review is incomplete. Testing requires precision and recall on a labelled set of Indian contracts, plus a count of critical fields silently omitted. Approval requires the business owner, the model-risk owner and a minute from the relevant committee (credit or operational risk).</li>
+  <li><strong>High-risk.</strong> Any use case that can autonomously influence a customer outcome, a payment, a regulatory return or a board number, or that operates with limited human intervention. Example: an agent that drafts and routes a payment exception or that scores a first-time borrower in a tier-three city and surfaces a recommended limit. Autonomy is material; reversal may be slow or incomplete. Testing includes adversarial or red-team exercises, residual-error measurement after human review, and a documented fallback that continues the process without the AI tool. Approval requires board or board-committee minute that explicitly accepts the residual risk.</li>
+</ul>
+
+<p>Credit decisioning, fraud detection that can freeze accounts, and any agentic system that can initiate or modify a financial transaction almost always land in the high-risk tier. Internal productivity tools that never leave the finance department with unsigned numbers usually remain low-risk. Re-assess the tier whenever the use case, scale, autonomy or observed error rate changes materially. A mid-sized NBFC or corporate treasury can use shorter documentation than a large bank, provided every material element is present and the tier drives different control intensity.</p>
+
+<div class="callout">
+<strong>Emerging-economy note:</strong> Language mix, local regulatory phrasing and internal chart-of-accounts names most often expose residual error in Indian evaluations. Do not rely solely on vendor-supplied English test sets.
+</div>
+
+<h2 id="kill">Designing a kill-switch and intervention procedure that actually works</h2>
+
+<p>The RAAI Guidance requires entities to intervene, override, suspend or terminate an agent independently of the system itself, and to promptly disable AI-enabled actions, including through a kill-switch where necessary. It also expects periodic testing of fallback arrangements so critical services can continue without AI. A kill switch that exists only as a sentence in a policy is not a control. The protocol requires four concrete elements.</p>
+
+<ol>
+  <li><strong>Named owner and tested procedure.</strong> One individual (normally the process owner or a designated control officer) is named on the model card or risk-tier memo. That individual must have executed the disable procedure at least once in the last quarter and logged the time taken. Target: under five minutes from decision to complete disable for high-risk tools; under fifteen minutes for medium-risk tools.</li>
+  <li><strong>Independent of the agent.</strong> The disable path must not rely on the agent itself or on a single vendor dashboard that the agent could theoretically lock. Common patterns include an API key revocation that takes effect immediately, a network-level block, or a feature flag controlled by an internal system. For agentic tools the protocol also requires a hard limit on the actions, systems, data and tools the agent can reach—least privilege by design.</li>
+  <li><strong>Fallback that has been rehearsed.</strong> The business process must continue without the AI tool. For a variance-commentary tool the fallback is the previous manual template. For a customer-query tool the fallback is routing to a human agent. The protocol requires a short table-top or live test of the fallback at least twice a year for high-risk tools and once a year for medium-risk tools. The test result is logged.</li>
+  <li><strong>Clear boundary between autonomous and human-approved actions.</strong> The risk-tier memo lists which actions the system may take without further human confirmation and which require prior approval. Higher-consequence actions (anything that moves money, freezes an account or alters a customer’s access to credit) require human approval. The kill switch sits above both categories.</li>
+</ol>
+
+<p>Most mid-sized teams complete the first kill-switch design and test in two to three working days once the template exists. Subsequent tools reuse the same disable patterns. The log of the last test is what an inspector or external auditor will sample.</p>
+
+<h2 id="genai">GenAI-specific output controls and residual-hallucination statements</h2>
+
+<p>The RAAI Guidance notes that generative AI outputs can be hallucinated, incomplete or inconsistent and that entities remain responsible for services delivered using these systems. It expects processes to identify and rectify errors. The protocol turns these expectations into a residual-risk statement that can be minuted.</p>
+
+<p>For every material GenAI use case the owner must produce a short quantitative statement after task-specific testing:</p>
+
+<ul>
+  <li>For narrative generation (variance commentary, MD&A drafts): percentage of material numerical claims that cannot be traced to the source data pack after the mandated human review.</li>
+  <li>For extraction tasks: precision and recall on a labelled set of Indian documents, plus a count of critical fields silently omitted.</li>
+  <li>For customer-facing drafts: rate of responses that a compliance reviewer marks as misleading or incomplete, plus a language-quality score for Hindi and major regional languages if those are in scope.</li>
+</ul>
+
+<p>The residual-risk statement must name the human control that reduces the raw model error to the residual figure. “The model sometimes hallucinates” is not acceptable. “Raw hallucination rate on the 40-document test set was 12 per cent; after the mandatory controller review the residual material-error rate accepted by the owner is 1 per cent” is acceptable. The statement is what the board minutes and what the auditor later samples. Automated checks can lower the raw rate before human review; they do not replace the residual-risk number.</p>
+
+<div class="callout">
+<strong>Practical tip:</strong> Keep the evaluation set in a locked folder that is refreshed every quarter with new real documents from the Indian operations. Include at least one Hindi or regional-language case if the tool is used with those languages. Do not let the vendor supply the only test cases.
+</div>
+
+<h2 id="board">Board paper and minute language that satisfies the Guidance</h2>
+
+<p>The RAAI Guidance expects a board-approved AI strategy and policy, clear accountability, and the ability to show that residual risk has been considered. A one-page board paper (or an appendix to the regular risk paper) is usually sufficient for a new high-risk or material medium-risk use case. The paper should contain the precise use case and exclusions, the assigned risk tier and the factors that drove it, the residual-risk statement, the named kill-switch owner with last test date and time, the third-party arrangement and data-residency confirmation, and the recommendation (approve, approve with conditions, or reject).</p>
+
+<p>Suggested minute language that has survived early Indian inspections reads: “The Committee noted the residual material-error rate of X per cent after human review, the tested kill-switch procedure, and the fallback arrangement. It approved the use case for the stated scope and accepted the residual risk. The business owner will report any material incident or material change in error rate at the next meeting.” The minute reference is added to the model card or risk-tier memo. For low-risk tools a simpler process-owner sign-off is normally sufficient, provided the living GenAI-use register captures them.</p>
+
+<h2 id="third">Third-party agentic systems and concentration-risk controls</h2>
+
+<p>Most Indian finance teams will use vendor APIs or foundation models rather than train their own. The RAAI Guidance stresses that accountability cannot be transferred to a third party and that entities should assess concentration risk from common models or platforms. The protocol adds four extra requirements for any third-party or agentic system:</p>
+
+<ul>
+  <li>Vendor name, contract reference and the contractual right to receive advance notice of material model changes, plus a right to audit or to receive audit reports relevant to the residual risks.</li>
+  <li>Data-residency and sub-processor list, confirming compliance with any applicable localisation or cross-border rules under the Digital Personal Data Protection Act or sectoral guidelines.</li>
+  <li>Least-privilege definition of the actions, systems, data and tools the agent can reach, and confirmation that the kill-switch path is independent of the vendor dashboard.</li>
+  <li>Exit and fallback plan: how the process continues if the vendor API is unavailable for more than a stated number of hours, and whether a second provider has been qualified for the same use case.</li>
+</ul>
+
+<p>These lines support the third-party and resilience expectations in the RAAI Guidance and give the controller a concrete document when an inspector asks about concentration risk on a single foundation-model provider. For high-risk agentic tools note whether the vendor has been classified as a critical service provider subject to enhanced monitoring.</p>
+
+<h2 id="monitor">Monitoring, incident reporting and re-validation triggers</h2>
+
+<p>A tier assignment and a kill-switch test that are performed once and filed are useless. The protocol imposes three lightweight disciplines that keep the controls alive:</p>
+
+<ul>
+  <li>Every material change—vendor model update, addition of a new knowledge base, change in human-review depth, or observed increase in residual error—creates a re-assessment of the risk tier and a new version of the residual-risk statement. Previous versions are retained for the same period as other finance-control documents (normally seven years).</li>
+  <li>The business owner re-confirms the residual-risk numbers at least quarterly by re-running a sample of the evaluation set. The confirmation is logged. For high-risk tools the kill-switch procedure is re-tested at the same cadence.</li>
+  <li>Any incident in which a GenAI output reached a board pack, a customer or a regulatory return with a material error, or in which the kill switch failed to operate within the target time, triggers an immediate re-review. The incident reference is added to the version history and reported to the relevant committee. Route these through the existing operational-risk or model-risk incident process with a specific AI tag.</li>
+</ul>
+
+<p>These rules keep the protocol aligned with the living nature of foundation models without creating heavy change-management bureaucracy. Mid-sized NBFCs and corporate treasuries can implement them with the same spreadsheet or controlled folder already used for other finance-control evidence.</p>
+
+<h2 id="checklist">Closing field checklist for controllers, CROs and audit chairs</h2>
+
+<p>Use this checklist before the next board or audit-committee meeting, or before an RBI inspection is announced. Tick only when the evidence can be opened in five minutes.</p>
+
+<ul>
+  <li>Every material GenAI or agentic use case has a current risk-tier assignment that cites the RAAI factors and drives different testing and approval intensity.</li>
+  <li>The residual-risk statement for each material use case is quantitative, names the human control, and has been confirmed within the last quarter.</li>
+  <li>A named individual has tested the kill-switch or disable procedure within the last quarter; the time taken is logged and meets the target (five minutes for high-risk, fifteen for medium-risk).</li>
+  <li>The disable path is independent of the agent or vendor dashboard; least-privilege limits on agent actions are documented.</li>
+  <li>A fallback process has been rehearsed at least once in the last year (twice for high-risk tools) and the result is logged.</li>
+  <li>For any third-party tool the contract contains advance-notice, audit and exit rights; data-residency is confirmed; concentration risk is noted.</li>
+  <li>High-risk and material medium-risk use cases have a board or committee minute that accepts the residual risk; the minute reference is on the model card or risk-tier memo.</li>
+  <li>The living GenAI-use register captures all tools, including shadow instances, and feeds the risk-tier process.</li>
+  <li>Incident reporting routes material GenAI errors or kill-switch failures to the relevant committee with an AI tag.</li>
+  <li>Evaluation sets contain Indian documents and, where relevant, Hindi or regional-language cases; they are refreshed quarterly and are not solely vendor-supplied.</li>
+</ul>
+
+<p>When every item can be evidenced, the finance function has moved from policy language to an operating protocol that satisfies the core expectations of the RBI RAAI Guidance. The protocol is light enough for a mid-sized Indian bank, NBFC or corporate finance team to maintain, and complete enough for an inspection team or external auditor to accept.</p>
+
+<footer>
+  Dr. Debasis Pahi | Ph.D. (IIT Kharagpur) | DrDPKlass | drdpklass.com<br>
+  AI & Business Series · 18 December 2026
+</footer>
+</div>
+</body>
+</html>
