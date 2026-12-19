@@ -1,1 +1,201 @@
-PLACEHOLDER_HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funding Cost Crowding for NBFCs: Downstream Effects of RBI’s General-Purpose Bank Bond Framework | DrDPKlass</title>
+<meta name="description" content="Practical protocol for reading RBI’s general-purpose bank bond proposal through the NBFC funding-cost channel and its pass-through to MSME and household credit pricing.">
+<link rel="canonical" href="https://drdpklass.com/blogs/2026-12-19-Funding-Cost-Crowding-for-NBFCs-Downstream-Effects-of-RBI-General-Purpose-Bank-Bond-Framework.html">
+<meta property="og:title" content="Funding Cost Crowding for NBFCs: Downstream Effects of RBI’s General-Purpose Bank Bond Framework | DrDPKlass">
+<meta property="og:description" content="Practical protocol for reading RBI’s general-purpose bank bond proposal through the NBFC funding-cost channel and its pass-through to MSME and household credit pricing.">
+<meta property="og:url" content="https://drdpklass.com/blogs/2026-12-19-Funding-Cost-Crowding-for-NBFCs-Downstream-Effects-of-RBI-General-Purpose-Bank-Bond-Framework.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DrDPKlass">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Funding Cost Crowding for NBFCs: Downstream Effects of RBI’s General-Purpose Bank Bond Framework",
+  "datePublished": "2026-12-19",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Debasis Pahi",
+    "affiliation": "IIT Kharagpur"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DrDPKlass",
+    "url": "https://drdpklass.com"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://drdpklass.com/blogs/2026-12-19-Funding-Cost-Crowding-for-NBFCs-Downstream-Effects-of-RBI-General-Purpose-Bank-Bond-Framework.html"
+  },
+  "url": "https://drdpklass.com/blogs/2026-12-19-Funding-Cost-Crowding-for-NBFCs-Downstream-Effects-of-RBI-General-Purpose-Bank-Bond-Framework.html",
+  "description": "Practical protocol for reading RBI’s general-purpose bank bond proposal through the NBFC funding-cost channel and its pass-through to MSME and household credit pricing."
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root { --navy: #0a4275; --gold: #ffc107; --text: #1a1a1a; --muted: #555; }
+* { box-sizing: border-box; }
+body { font-family: 'Source Serif 4', Georgia, serif; color: var(--text); line-height: 1.65; margin: 0; background: #fff; }
+.container { max-width: 820px; margin: 0 auto; padding: 2rem 1.25rem; }
+header { border-bottom: 4px solid var(--navy); padding-bottom: 1rem; margin-bottom: 1.5rem; }
+.series { font-family: 'Source Sans 3', sans-serif; color: var(--navy); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.04em; text-transform: uppercase; }
+h1 { font-size: 1.85rem; line-height: 1.25; color: var(--navy); margin: 0.4rem 0 0.5rem; }
+.meta { font-family: 'Source Sans 3', sans-serif; font-size: 0.9rem; color: var(--muted); }
+h2 { font-size: 1.35rem; color: var(--navy); margin-top: 2rem; border-bottom: 1px solid #e0e0e0; padding-bottom: 0.3rem; }
+h3 { font-size: 1.1rem; color: var(--navy); }
+.callout { background: #f8f4e9; border-left: 4px solid var(--gold); padding: 1rem 1.25rem; margin: 1.25rem 0; font-family: 'Source Sans 3', sans-serif; font-size: 0.95rem; }
+.callout strong { color: var(--navy); }
+ul, ol { padding-left: 1.4rem; }
+li { margin-bottom: 0.4rem; }
+.toc { background: #f4f7fb; padding: 1rem 1.25rem; border-radius: 6px; font-family: 'Source Sans 3', sans-serif; font-size: 0.95rem; margin-bottom: 1.5rem; }
+.toc a { color: var(--navy); text-decoration: none; }
+.toc a:hover { text-decoration: underline; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #ddd; font-family: 'Source Sans 3', sans-serif; font-size: 0.85rem; color: var(--muted); }
+@media print {
+  body { font-size: 11pt; }
+  .container { max-width: 100%; padding: 0; }
+  .callout { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <div class="series">Policy Analysis Series · Daily Briefing</div>
+  <h1>Funding Cost Crowding for NBFCs: Downstream Effects of RBI’s General-Purpose Bank Bond Framework</h1>
+  <div class="meta">Dr. Debasis Pahi | Ph.D. (IIT Kharagpur) | DrDPKlass | drdpklass.com<br>19 December 2026</div>
+</header>
+
+<div class="toc">
+  <strong>Contents</strong>
+  <ol>
+    <li><a href="#context">The proposal, the NBFC channel, and why the crowding angle matters</a></li>
+    <li><a href="#supply">Estimated bank bond supply and the competitive bid for the same investor pool</a></li>
+    <li><a href="#transmission">Transmission mechanisms from bank bonds to NBFC yields</a></li>
+    <li><a href="#downstream">Downstream effects on MSME, retail and infrastructure credit pricing</a></li>
+    <li><a href="#monitoring">Monitoring protocols for credit committees, ALCOs and scholars</a></li>
+    <li><a href="#risks">Risks, incentives and emerging-economy caveats</a></li>
+    <li><a href="#checklist">Closing field checklist for policy readers and practitioners</a></li>
+  </ol>
+</div>
+
+<p>On 18 December 2026 market commentary crystallised around a concrete estimate: under the Reserve Bank of India’s proposed framework that would permit banks to issue general-purpose bonds, Indian banks could raise between $7 billion and $9 billion in FY28. The same commentary noted that non-bank financial company (NBFC) spreads had already widened 25–30 basis points in anticipation. The observation is more than a market note. It identifies a second-round transmission channel that the original draft, released earlier in the month, did not place at the centre of the policy design. Banks gain a new liability tool; NBFCs, which share the same institutional investor base, face higher funding costs; those higher costs are then passed, with varying lags and pass-through rates, into the price of credit extended to micro, small and medium enterprises (MSMEs), households and selected infrastructure borrowers.</p>
+
+<p>This white paper supplies a practical reading protocol for that channel. It is written for Indian finance scholars who will estimate funding-cost spillovers, for credit committees inside banks and NBFCs that must price the resulting loan book, and for policy analysts who need to separate the intended liquidity relief for banks from the unintended tightening for non-bank credit. The analysis treats the draft as a regulatory instrument whose design features—maturity floor, SLR exemption and unrestricted use of proceeds—alter the relative attractiveness of bank bonds versus NBFC bonds and commercial paper in the same investor portfolios.</p>
+
+<p>Further reading on DrDPKlass: the 5 December 2026 note on the RBI draft framework itself examines the liquidity-relief versus deposit-mobilisation trade-off inside banks; the 28 November 2026 note on MSME credit friction under the Unified Lending Interface examines residual frictions in the last-mile credit market. This paper focuses on the competitive funding-cost interaction between the two sectors once the general-purpose bond channel is live.</p>
+
+<h2 id="context">The proposal, the NBFC channel, and why the crowding angle matters</h2>
+
+<p>Non-bank financial companies remain a material source of credit for India’s smaller enterprises, households and selected infrastructure segments. Many of these borrowers have limited direct access to bank balance sheets, either because of information frictions, collateral constraints or the operational costs of small-ticket lending. NBFCs intermediate by raising wholesale funds—bonds, commercial paper and bank lines—and on-lending. Their funding cost is therefore a first-order determinant of the interest rate faced by the end borrower.</p>
+
+<p>The December 2026 draft enlarges the set of liabilities banks may issue. Minimum maturity falls from seven to five years; proceeds of general-purpose bonds are exempt from the statutory liquidity ratio; use of funds is not restricted to particular asset classes. From the perspective of a mutual fund, insurance company or pension fund that already holds both bank and NBFC paper, the new instrument is a close substitute for an NBFC bond of similar maturity and rating. When banks supply an additional $7–9 billion of such paper in a single year, the same investor base must absorb the incremental supply. Unless investor demand expands one-for-one, equilibrium yields on the competing paper rise.</p>
+
+<div class="callout">
+<strong>Policy reader’s test:</strong> If an NBFC’s ALCO or treasury paper for the next two quarters does not contain an explicit comparison of its own five-year bond yield against the expected yield on a comparable general-purpose bank bond (after the SLR exemption value), the crowding channel has not yet been translated into an operational funding decision.
+</div>
+
+<p>The channel is material precisely because the investor pools overlap. Indian mutual funds, life insurers and provident funds hold both bank and NBFC paper. A rise in the relative supply of bank bonds therefore tightens the pricing of the residual demand for NBFC paper. Early market evidence of 25–30 basis-point widening in NBFC spreads is consistent with this anticipation effect even before any actual issuance has occurred.</p>
+
+<h2 id="supply">Estimated bank bond supply and the competitive bid for the same investor pool</h2>
+
+<p>Citi’s estimate of $7–9 billion in FY28 is large relative to recent annual NBFC bond issuance in the same maturity bucket. The precise number will depend on final design features, bank balance-sheet needs and market conditions, yet the order of magnitude is sufficient to move spreads. The SLR exemption is the feature that makes the bank instrument especially competitive. An ordinary deposit requires the bank to hold roughly 18.5 percent in SLR securities; the general-purpose bond does not. The avoided opportunity cost of low-yielding government securities lowers the all-in cost of the bond relative to a deposit and, by extension, relative to an NBFC bond that carries no such exemption.</p>
+
+<p>Investor-base composition amplifies the effect. Life insurance companies and pension funds have long-duration liabilities and are natural buyers of five-year paper. Mutual funds that run short- and medium-term bond funds can also absorb the issuance, particularly if the bonds are rated in the upper investment-grade range. These same investors are the primary buyers of higher-quality NBFC bonds. When banks place large volumes, the residual demand curve for NBFC paper shifts leftward. The shift is larger for NBFCs whose paper is closest in rating and maturity to the new bank bonds—typically the larger, higher-rated non-banks.</p>
+
+<div class="callout">
+<strong>Practical tip:</strong> When modelling the supply shock, treat the SLR exemption as a reduction in the effective cost of the bank bond rather than as a pure volume increase. The cost advantage, not merely the volume, determines how far NBFC yields must rise to clear the market.
+</div>
+
+<p>Smaller or lower-rated NBFCs may be less directly affected if their paper trades in a different investor segment, yet they face a second-round effect: if larger NBFCs are crowded out of the bond market, they may bid more aggressively for bank lines or commercial paper, raising costs further down the chain. The net result is a broader increase in non-bank funding costs even if the primary substitution occurs at the upper end of the rating spectrum.</p>
+
+<h2 id="transmission">Transmission mechanisms from bank bonds to NBFC yields</h2>
+
+<p>Three mechanisms operate simultaneously.</p>
+
+<p>First, the direct substitution effect. An institutional investor that previously allocated a fixed share of its corporate-bond sleeve to NBFC paper now faces a larger menu of bank paper with comparable duration and a modest yield advantage once the SLR exemption is capitalised. Rebalancing reduces demand for the NBFC name and raises its yield.</p>
+
+<p>Second, the information and signalling effect. The mere announcement of the framework, combined with a credible estimate of potential supply, has already produced the observed 25–30 basis-point widening. Markets price the expected future supply before any bond is issued. This anticipation effect can persist until the final directions clarify the volume limits, if any, and the effective date.</p>
+
+<p>Third, the bank-line channel. Many NBFCs rely on bank borrowings as a complementary funding source. If banks themselves become more liquid because of the new bond channel, they may be willing to extend larger lines; yet the same liquidity can also make banks more selective about the spread they charge on those lines once NBFC bond yields have risen. The net effect on the blended funding cost of an NBFC is therefore ambiguous and must be measured rather than assumed.</p>
+
+<p>Pass-through from funding cost to lending rate is incomplete and lagged. Larger NBFCs with diversified funding and stronger pricing power can absorb part of the increase in their net interest margin. Smaller NBFCs, or those with a high share of floating-rate wholesale funding, pass a larger fraction through within one or two quarters. Empirical estimates from earlier episodes of wholesale-funding stress in India suggest pass-through rates between 40 and 70 percent within two quarters, with higher rates for unsecured retail and MSME products than for secured vehicle or housing loans.</p>
+
+<div class="callout">
+<strong>ALCO metric:</strong> Track the spread between a representative five-year AA NBFC bond and a comparable bank bond, both before and after the SLR-exemption adjustment. A sustained widening above the pre-announcement baseline of more than 20 basis points is a signal that crowding is material and that loan-pricing models should be recalibrated.
+</div>
+
+<h2 id="downstream">Downstream effects on MSME, retail and infrastructure credit pricing</h2>
+
+<p>The end borrowers most exposed are those who rely on NBFCs rather than on banks. MSME working-capital and term loans, unsecured consumer credit, and selected infrastructure project finance fall into this category. A 30 basis-point rise in the NBFC’s marginal funding cost, with 60 percent pass-through, produces an 18 basis-point increase in the lending rate. For a ₹50 lakh MSME term loan the absolute increase is modest; for a portfolio of thousands of such loans the aggregate effect on debt-service coverage and on new credit demand is measurable.</p>
+
+<p>Priority-sector and inclusion objectives are indirectly affected. Banks meet a portion of their priority-sector targets by purchasing NBFC portfolios or by co-lending. If NBFC origination slows because of higher funding costs, the volume of assets available for purchase declines. Banks may then need to originate more directly, or the overall flow of credit to the priority segments may slow. The draft itself contains no automatic offset for this second-round effect.</p>
+
+<p>Infrastructure financing by NBFCs faces a similar pressure. Many infrastructure-focused NBFCs have relied on longer-tenor bond issuance. Competition from five-year general-purpose bank bonds can compress the tenor or raise the cost of that issuance, lengthening the period during which projects must rely on shorter-term bank lines or on sponsor support.</p>
+
+<p>Household credit, particularly unsecured personal loans and consumer durables finance, is the most price-elastic segment. Even a modest rate increase can reduce origination volumes, especially if the increase coincides with other regulatory tightening on unsecured exposure. Credit committees inside NBFCs will therefore need to distinguish between a temporary anticipation effect and a structural rise in the cost of funds when they set pricing grids for the next two quarters.</p>
+
+<h2 id="monitoring">Monitoring protocols for credit committees, ALCOs and scholars</h2>
+
+<p>Credit committees and ALCOs can operationalise the channel with four concrete steps.</p>
+
+<ol>
+  <li><strong>Textual mapping.</strong> Extract from the final directions (or the draft while comments remain open) the precise definitions of general-purpose issuance, any volume or share caps, the SLR treatment, minimum maturity, and the effective date. Note whether the bonds will be eligible as high-quality liquid assets and under what haircuts.</li>
+  <li><strong>Spread monitoring.</strong> Construct a simple spread series: five-year AA NBFC bond yield minus five-year bank bond yield, adjusted for the estimated value of the SLR exemption. Update the series weekly while the market is pricing the framework and monthly thereafter.</li>
+  <li><strong>Pass-through simulation.</strong> For a representative NBFC balance sheet, estimate the impact of a 20, 40 and 60 basis-point rise in marginal funding cost on the blended cost of funds and on the pricing of the three largest product segments. Include a lag structure consistent with the firm’s own historical pass-through.</li>
+  <li><strong>Portfolio stress.</strong> Run a reverse-stress case in which NBFC bond-market access narrows further (for example, because of a concurrent rise in credit spreads) and the firm must refinance with bank lines or commercial paper at still higher cost. Identify the volume of origination that would need to be curtailed to protect the net interest margin.</li>
+</ol>
+
+<p>Scholars can contribute by constructing a panel of NBFC bond yields and bank bond yields around the announcement and the eventual effective date. Differential exposure can be measured by the pre-announcement share of five-year paper in each NBFC’s liability mix, or by the overlap in investor holdings documented in mutual-fund and insurance portfolios. Because the framework is proposed to take effect in April 2027, the pre-period remains open for clean data collection.</p>
+
+<div class="callout">
+<strong>Board-paper minimum:</strong> Any proposal that revises an NBFC’s funding plan in light of the framework should contain (i) the calculated spread widening in basis points, (ii) the projected change in the share of bank borrowings versus bonds over four quarters, and (iii) the estimated pass-through to the three largest product yields under a 50 percent and an 80 percent pass-through assumption.
+</div>
+
+<h2 id="risks">Risks, incentives and emerging-economy caveats</h2>
+
+<p>Several risks deserve explicit attention.</p>
+
+<p>First, concentration of the supply shock. Larger, higher-rated banks will issue the bulk of the general-purpose bonds. The crowding effect will therefore be strongest for higher-rated NBFCs that compete for the same investor base. Lower-rated or smaller NBFCs may experience a milder direct effect but a stronger indirect effect through bank-line pricing. The distributional consequence is a relative funding advantage for the largest non-banks and a relative disadvantage for the mid-tier, which can widen rather than narrow credit-access gaps.</p>
+
+<p>Second, investor-base risk. The same mutual funds, insurers and pension funds that absorb the new bank supply are more mark-to-market sensitive than retail depositors. In a period of rising yields or risk aversion, both bank and NBFC spreads can widen simultaneously. The SLR exemption protects the bank’s funding cost but does not protect the investor against mark-to-market losses; those losses can reduce subsequent demand for both classes of paper.</p>
+
+<p>Third, regulatory-arbitrage and behavioural risk. If the all-in cost of a general-purpose bank bond falls materially below the cost of an equivalent NBFC bond, some NBFCs may seek to reclassify or restructure liabilities, or to increase reliance on bank lines that are themselves funded by the new bonds. The net system-level funding composition may therefore shift less than the gross issuance figures suggest. Monitoring must track both the primary bond markets and the secondary bank-line market.</p>
+
+<p>Emerging-economy caveats are material. India’s corporate-bond market remains shallower than those of many advanced economies; a $7–9 billion supply shock is therefore large relative to market depth. Investor concentration is higher, so the same few large buyers can move spreads more than in a deeper market. Data on investor holdings are less granular, which raises the bar for scholars who wish to identify the precise rebalancing channel. Finally, the pass-through to end-borrower rates is mediated by a still-evolving set of co-lending and portfolio-purchase arrangements whose contractual terms are not always public. Estimates of the ultimate credit-price effect will therefore carry wider confidence intervals than comparable estimates in deeper markets.</p>
+
+<p>These caveats do not eliminate the channel; they define the measurement strategy. A practical protocol that begins with the observable spread series, incorporates the SLR-exemption adjustment, and then maps the resulting funding-cost change onto product-level pricing grids will still produce decision-useful information for credit committees and for researchers.</p>
+
+<h2 id="checklist">Closing field checklist for policy readers and practitioners</h2>
+
+<p>Use the following checklist before the next ALCO, credit-committee or research-design meeting that touches the framework.</p>
+
+<ul>
+  <li>Have you extracted the final (or draft) definitions of general-purpose issuance, maturity floor, SLR treatment and any volume caps?</li>
+  <li>Have you constructed the adjusted spread series between a representative NBFC bond and a comparable bank bond?</li>
+  <li>Have you estimated the pass-through rate for your own (or the sample’s) largest product segments under at least two lag assumptions?</li>
+  <li>Have you identified the share of your investor base that also holds bank bonds of similar maturity?</li>
+  <li>Have you run the reverse-stress case in which bond-market access narrows further and bank lines become the residual funding source?</li>
+  <li>Have you documented the second-round effect on priority-sector asset purchases or co-lending volumes?</li>
+  <li>Have you recorded the pre-announcement baseline so that later changes can be measured against it?</li>
+  <li>Have you separated the anticipation effect already visible in spreads from the structural effect that will appear only after issuance begins?</li>
+</ul>
+
+<div class="callout">
+<strong>Field note:</strong> The checklist is deliberately short. Completing it forces the separation of the bank-liquidity channel (already examined in the 5 December note) from the NBFC-crowding channel examined here. Both channels can operate at the same time; only the second is the subject of this protocol.
+</div>
+
+<p>The framework remains in draft form, with industry feedback still open and an effective date proposed for April 2027. The window is therefore open both for operational preparation inside treasuries and credit committees and for the design of identification strategies that can later measure the size of the crowding effect. A disciplined reading protocol that begins with the investor-overlap fact and ends with a product-level pricing simulation will keep the downstream consequences visible before they appear in the loan-book data.</p>
+
+<footer>
+  <p>Dr. Debasis Pahi | Ph.D. (IIT Kharagpur) | DrDPKlass | drdpklass.com<br>
+  Policy Analysis Series · 19 December 2026<br>
+  This white paper is original analysis for practitioners and scholars. It is not legal, investment or regulatory advice.</p>
+</footer>
+</div>
+</body>
+</html>
