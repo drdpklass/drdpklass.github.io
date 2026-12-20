@@ -7,3 +7,4 @@ Date | Field | Title | Filename
 2026-12-11 | AI & Business | Model Card Protocol for GenAI Tools Deployed in Indian Finance Operations | 2026-12-11-Model-Card-Protocol-for-GenAI-Tools-Deployed-in-Indian-Finance-Operations.html
 2026-12-14 | Research | Robustness Protocols That Separate Genuine Identification from Specification Searching in Indian Finance Research | 2026-12-14-Robustness-Protocols-Separating-Identification-from-Specification-Search-Indian-Finance-Papers.html
 2026-12-19 | Policy Analysis Series | Funding Cost Crowding for NBFCs: Downstream Effects of RBI’s General-Purpose Bank Bond Framework | 2026-12-19-Funding-Cost-Crowding-for-NBFCs-Downstream-Effects-of-RBI-General-Purpose-Bank-Bond-Framework.html
+2026-12-20 | Career & Interview Tips | Faculty Offer Negotiation Checklist for Indian Commerce Positions: Load, Support, and Walk-Away Points | 2026-12-20-Faculty-Offer-Negotiation-Checklist-for-Indian-Commerce-Positions.html
