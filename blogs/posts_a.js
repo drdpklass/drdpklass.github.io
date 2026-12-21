@@ -1,4 +1,5 @@
 const POSTS_A = [
+  ["2026-12-21","21 Dec 2026","research","Research","tag-research","Variable Construction Protocols for Indian Finance Research That Prevent Reviewer Claims of Ad Hoc Measurement","blogs/2026-12-21-Variable-Construction-Protocols-for-Indian-Finance-Research-That-Prevent-Reviewer-Claims-of-Ad-Hoc-Measurement.html"],
   ["2026-12-20","20 Dec 2026","career","Career & Interview Tips","tag-career","Faculty Offer Negotiation Checklist for Indian Commerce Positions: Load, Support, and Walk-Away Points","blogs/2026-12-20-Faculty-Offer-Negotiation-Checklist-for-Indian-Commerce-Positions.html"],
   ["2026-12-19","19 Dec 2026","policy","Policy Analysis Series","tag-policy","Funding Cost Crowding for NBFCs: Downstream Effects of RBI’s General-Purpose Bank Bond Framework","blogs/2026-12-19-Funding-Cost-Crowding-for-NBFCs-Downstream-Effects-of-RBI-General-Purpose-Bank-Bond-Framework.html"],
   ["2026-12-18","18 Dec 2026","ai","AI & Business","tag-ai","Risk-Tier and Kill-Switch Protocol for GenAI under the RBI RAAI Guidance","blogs/2026-12-18-Risk-Tier-and-Kill-Switch-Protocol-for-GenAI-under-the-RBI-RAAI-Guidance.html"],

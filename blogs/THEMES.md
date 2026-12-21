@@ -8,3 +8,4 @@ Date | Field | theme_key
 2026-12-14 | Research | research|robustness|identification-vs-spec-search
 2026-12-19 | Policy Analysis Series | policy|nbfc-funding-crowding|general-purpose-bond-supply-pass-through
 2026-12-20 | Career & Interview Tips | career|offer-negotiation|load-research-support-walkaway
+2026-12-21 | Research | research|variable-construction|ad-hoc-measurement-prevention
