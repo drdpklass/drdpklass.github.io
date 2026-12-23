@@ -1,4 +1,5 @@
 Date | Field | Title | Filename
+2026-12-23 | SDGs | Admission Diversity versus Outcome Inequality: An SDG 10 Evidence File for Indian Business Schools | 2026-12-23-Admission-Diversity-versus-Outcome-Inequality-SDG-10-Evidence-File-for-Indian-Business-Schools.html
 2026-12-22 | ESG | Weather Uncertainty Escalation Protocol for Indian Lenders after FSDC-SC Stability Flags | 2026-12-22-Weather-Uncertainty-Escalation-Protocol-for-Indian-Lenders-after-FSDC-SC-Stability-Flags.html
 2026-12-18 | AI & Business | Risk-Tier and Kill-Switch Protocol for GenAI under the RBI RAAI Guidance | 2026-12-18-Risk-Tier-and-Kill-Switch-Protocol-for-GenAI-under-the-RBI-RAAI-Guidance.html
 2026-12-17 | Teaching | Peer Calibration Protocols for Large Indian Commerce Classrooms That Keep Assessment Load Manageable | 2026-12-17-Peer-Calibration-Protocols-for-Large-Indian-Commerce-Classrooms-That-Keep-Assessment-Load-Manageable.html

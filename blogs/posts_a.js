@@ -1,4 +1,5 @@
 const POSTS_A = [
+  ["2026-12-23","23 Dec 2026","sdgs","SDGs","tag-sdgs","Admission Diversity versus Outcome Inequality: An SDG 10 Evidence File for Indian Business Schools","blogs/2026-12-23-Admission-Diversity-versus-Outcome-Inequality-SDG-10-Evidence-File-for-Indian-Business-Schools.html"],
   ["2026-12-22","22 Dec 2026","esg","ESG","tag-esg","Weather Uncertainty Escalation Protocol for Indian Lenders after FSDC-SC Stability Flags","blogs/2026-12-22-Weather-Uncertainty-Escalation-Protocol-for-Indian-Lenders-after-FSDC-SC-Stability-Flags.html"],
   ["2026-12-21","21 Dec 2026","research","Research","tag-research","Variable Construction Protocols for Indian Finance Research That Prevent Reviewer Claims of Ad Hoc Measurement","blogs/2026-12-21-Variable-Construction-Protocols-for-Indian-Finance-Research-That-Prevent-Reviewer-Claims-of-Ad-Hoc-Measurement.html"],
   ["2026-12-20","20 Dec 2026","career","Career & Interview Tips","tag-career","Faculty Offer Negotiation Checklist for Indian Commerce Positions: Load, Support, and Walk-Away Points","blogs/2026-12-20-Faculty-Offer-Negotiation-Checklist-for-Indian-Commerce-Positions.html"],

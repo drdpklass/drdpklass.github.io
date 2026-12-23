@@ -1,4 +1,5 @@
 Date | Field | theme_key
+2026-12-23 | SDGs | sdgs|inequality|admission-outcome-gap
 2026-12-22 | ESG | esg|physical-climate-risk|fsdc-weather-escalation-protocol
 2026-12-18 | AI & Business | ai|raai-guidance|risk-tier-killswitch-genai
 2026-12-17 | Teaching | teaching|peer-review|load-manageable-calibration
