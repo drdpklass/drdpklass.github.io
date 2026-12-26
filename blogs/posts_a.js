@@ -1,4 +1,5 @@
 const POSTS_A = [
+  ["2026-12-26","26 Dec 2026","policy","Policy Analysis Series","tag-policy","Capital Access versus Control Retention: Reading the 2026 Banking Corporate Governance Reforms Bill","blogs/2026-12-26-Capital-Access-versus-Control-Retention-Reading-the-2026-Banking-Corporate-Governance-Reforms-Bill.html"],
   ["2026-12-24","24 Dec 2026","teaching","Teaching","tag-teaching","Muddiest-Point Collection Protocols That Steer the Next Lecture Without Adding Marking","blogs/2026-12-24-Muddiest-Point-Collection-Protocols-That-Steer-the-Next-Lecture-Without-Adding-Marking.html"],
   ["2026-12-23","23 Dec 2026","sdgs","SDGs","tag-sdgs","Admission Diversity versus Outcome Inequality: An SDG 10 Evidence File for Indian Business Schools","blogs/2026-12-23-Admission-Diversity-versus-Outcome-Inequality-SDG-10-Evidence-File-for-Indian-Business-Schools.html"],
   ["2026-12-22","22 Dec 2026","esg","ESG","tag-esg","Weather Uncertainty Escalation Protocol for Indian Lenders after FSDC-SC Stability Flags","blogs/2026-12-22-Weather-Uncertainty-Escalation-Protocol-for-Indian-Lenders-after-FSDC-SC-Stability-Flags.html"],

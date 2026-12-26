@@ -12,3 +12,4 @@ Date | Field | theme_key
 2026-12-20 | Career & Interview Tips | career|offer-negotiation|load-research-support-walkaway
 2026-12-21 | Research | research|variable-construction|ad-hoc-measurement-prevention
 2026-12-24 | Teaching | teaching|muddiest-point|next-lecture-steering-no-marking
+2026-12-26 | Policy Analysis Series | policy|psb-fdi-governance-bill|capital-access-control-tradeoff
