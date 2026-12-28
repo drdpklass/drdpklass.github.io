@@ -1,4 +1,5 @@
 const POSTS_A = [
+  ["2026-12-28","28 Dec 2026","research","Research","tag-research","Pre-Registration Checklists That Make Indian Finance Identification Claims Defensible","blogs/2026-12-28-Pre-Registration-Checklists-That-Make-Indian-Finance-Identification-Claims-Defensible.html"],
   ["2026-12-27","27 Dec 2026","career","Career & Interview Tips","tag-career","Selection Committee Question Mapping for Early-Career Commerce Faculty: Aligning Answers to API Categories and Research Pipeline Constraints","blogs/2026-12-27-Selection-Committee-Question-Mapping-for-Early-Career-Commerce-Faculty.html"],
   ["2026-12-26","26 Dec 2026","policy","Policy Analysis Series","tag-policy","Capital Access versus Control Retention: Reading the 2026 Banking Corporate Governance Reforms Bill","blogs/2026-12-26-Capital-Access-versus-Control-Retention-Reading-the-2026-Banking-Corporate-Governance-Reforms-Bill.html"],
   ["2026-12-24","24 Dec 2026","teaching","Teaching","tag-teaching","Muddiest-Point Collection Protocols That Steer the Next Lecture Without Adding Marking","blogs/2026-12-24-Muddiest-Point-Collection-Protocols-That-Steer-the-Next-Lecture-Without-Adding-Marking.html"],
