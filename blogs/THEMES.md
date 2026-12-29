@@ -1,4 +1,5 @@
 Date | Field | theme_key
+2026-12-29 | ESG | esg|brsr-core-assurance|assessment-vs-reasonable-fy27
 2026-12-27 | Career & Interview Tips | career|interview-questions|api-research-alignment
 2026-12-23 | SDGs | sdgs|inequality|admission-outcome-gap
 2026-12-22 | ESG | esg|physical-climate-risk|fsdc-weather-escalation-protocol

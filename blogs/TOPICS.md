@@ -1,4 +1,5 @@
 Date | Field | Title | Filename
+2026-12-29 | ESG | Assessment versus Assurance under BRSR Core: A Board Protocol for the Top-1,000 Expansion | 2026-12-29-Assessment-versus-Assurance-under-BRSR-Core-Board-Protocol-for-Top-1000-Expansion.html
 2026-12-27 | Career & Interview Tips | Selection Committee Question Mapping for Early-Career Commerce Faculty: Aligning Answers to API Categories and Research Pipeline Constraints | 2026-12-27-Selection-Committee-Question-Mapping-for-Early-Career-Commerce-Faculty.html
 2026-12-23 | SDGs | Admission Diversity versus Outcome Inequality: An SDG 10 Evidence File for Indian Business Schools | 2026-12-23-Admission-Diversity-versus-Outcome-Inequality-SDG-10-Evidence-File-for-Indian-Business-Schools.html
 2026-12-22 | ESG | Weather Uncertainty Escalation Protocol for Indian Lenders after FSDC-SC Stability Flags | 2026-12-22-Weather-Uncertainty-Escalation-Protocol-for-Indian-Lenders-after-FSDC-SC-Stability-Flags.html
