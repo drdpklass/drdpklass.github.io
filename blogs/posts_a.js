@@ -1,4 +1,5 @@
 const POSTS_A = [
+  ["2026-12-30","30 Dec 2026","sdgs","SDGs","tag-sdgs","Operational Energy Intensity versus Installed Capacity: An SDG 7 Evidence File for Indian Business School Campuses","blogs/2026-12-30-Operational-Energy-Intensity-versus-Installed-Capacity-SDG-7-Evidence-File-for-Indian-Business-School-Campuses.html"],
   ["2026-12-29","29 Dec 2026","esg","ESG","tag-esg","Assessment versus Assurance under BRSR Core: A Board Protocol for the Top-1,000 Expansion","blogs/2026-12-29-Assessment-versus-Assurance-under-BRSR-Core-Board-Protocol-for-Top-1000-Expansion.html"],
   ["2026-12-28","28 Dec 2026","research","Research","tag-research","Pre-Registration Checklists That Make Indian Finance Identification Claims Defensible","blogs/2026-12-28-Pre-Registration-Checklists-That-Make-Indian-Finance-Identification-Claims-Defensible.html"],
   ["2026-12-27","27 Dec 2026","career","Career & Interview Tips","tag-career","Selection Committee Question Mapping for Early-Career Commerce Faculty: Aligning Answers to API Categories and Research Pipeline Constraints","blogs/2026-12-27-Selection-Committee-Question-Mapping-for-Early-Career-Commerce-Faculty.html"],
